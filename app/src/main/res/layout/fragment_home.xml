@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragment.HomeFragment">
+
+
+
+    <EditText
+        android:id="@+id/base"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        android:layout_marginEnd="160dp"
+        android:text="text1"/>
+
+    <Button
+        android:id="@+id/convertor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="convertor"
+        app:layout_constraintStart_toEndOf="@id/base"
+
+        />
+
+    <EditText
+        android:id="@+id/target"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        android:layout_marginEnd="160dp"
+        app:layout_constraintTop_toBottomOf="@id/convertor"
+        android:text="text1"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
